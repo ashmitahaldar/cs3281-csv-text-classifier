@@ -1,0 +1,433 @@
+row_number,expectation,current_keywords,deterministic_issues,llm_verdict,llm_suggested_keywords,llm_reason
+2,-,,,pass,,Expectation is null-like ('-'); keywords should be empty.
+3,,,,pass,,Empty expectation; keywords correctly empty.
+4,,,,pass,,Empty expectation; keywords correctly empty.
+5,,,,pass,,Empty expectation; keywords correctly empty.
+6,which applications should I use as a beginner to create my own website or project,web,,pass,web,Asks about creating a website/project — 'web' is appropriate.
+7,Honestly I would like to learn dirty work. And practical SWE mindsets.,se,,pass,se,Wants practical SWE mindsets — general 'se' fits.
+8,,,,pass,,Empty expectation; keywords correctly empty.
+9,Practice writing good architectures smoothly,design,,pass,design,Mentions writing good architectures — 'design' matches.
+10,"I have little baseline understanding of software engineering, hence it is hard for me to specify detailed aspects of SWE I want to learn. However, I am doing SWE internship in the coming summer, so I want to get prepared for the internship.",internships unsure se,,pass,internships unsure se,Preparing for an internship and uncertain about specifics; keywords match.
+11,,,,pass,,Empty expectation; keywords correctly empty.
+12,,,,pass,,Empty expectation; keywords correctly empty.
+13,,,,pass,,Empty expectation; keywords correctly empty.
+14,,,,pass,,Empty expectation; keywords correctly empty.
+15,,,,pass,,Empty expectation; keywords correctly empty.
+16,Production frameworks,frameworks,,pass,frameworks,Requests production frameworks — 'frameworks' matches.
+17,,,,pass,,Empty expectation; keywords correctly empty.
+18,,,,pass,,Empty expectation; keywords correctly empty.
+19,,,,pass,,Empty expectation; keywords correctly empty.
+20,,,,pass,,Empty expectation; keywords correctly empty.
+21,Practical software engineering skills that is highly relevant in industry.,industry se,,pass,industry se,Seeks industry-relevant SWE skills — 'industry' and 'se' match.
+22,,,,pass,,Empty expectation; keywords correctly empty.
+23,,,,pass,,Empty expectation; keywords correctly empty.
+24,,,,pass,,Empty expectation; keywords correctly empty.
+25,Java OOP,java oop,,pass,java oop,Explicitly requests Java OOP — 'java' and 'oop' match.
+26,,,,pass,,Empty expectation; keywords correctly empty.
+27,,,,pass,,Empty expectation; keywords correctly empty.
+28,,,,pass,,Empty expectation; keywords correctly empty.
+29,,,,pass,,Empty expectation; keywords correctly empty.
+30,Learn more about the standard of SWE,se,,pass,se,Wants to learn standards of SWE — 'se' is appropriate.
+31,,,,pass,,Empty expectation; keywords correctly empty.
+32,NIL,,,pass,,Expectation is null-like ('NIL'); keywords should be empty.
+33,NIL,,,pass,,Expectation is null-like ('NIL'); keywords should be empty.
+34,,,,pass,,Empty expectation; keywords correctly empty.
+35,Nil,,,pass,,Expectation is null-like ('Nil'); keywords should be empty.
+36,,,,pass,,Empty expectation; keywords correctly empty.
+37,N/A,,,pass,,Expectation is null-like ('N/A'); keywords should be empty.
+38,,,,pass,,Empty expectation; keywords correctly empty.
+39,na,,,pass,,Expectation is null-like ('na'); keywords should be empty.
+40,Proper SWE development projects,se,,pass,se,Asks for proper SWE development projects — 'se' fits.
+41,,,,pass,,Empty expectation; keywords correctly empty.
+42,,,,pass,,Empty/null expectation and keywords are empty.
+43,Best practices in SE,se,,pass,se,Matches general software engineering best practices.
+44,,,,pass,,Empty/null expectation and keywords are empty.
+45,,,,pass,,Empty/null expectation and keywords are empty.
+46,,,,pass,,Empty/null expectation and keywords are empty.
+47,,,,pass,,Empty/null expectation and keywords are empty.
+48,devops,devops,,pass,devops,Expectation explicitly about devops.
+49,,,,pass,,Empty/null expectation and keywords are empty.
+50,,,,pass,,Empty/null expectation and keywords are empty.
+51,,,,pass,,Empty/null expectation and keywords are empty.
+52,How to manage complexity. How to be a good team member.,pending,,fail,design groupwork soft,"Expectation mentions managing complexity (design) and teamwork (groupwork, soft); 'pending' is inappropriate."
+53,,,,pass,,Empty/null expectation and keywords are empty.
+54,,,,pass,,Empty/null expectation and keywords are empty.
+55,,,,pass,,Empty/null expectation and keywords are empty.
+56,,,,pass,,Empty/null expectation and keywords are empty.
+57,,,,pass,,Empty/null expectation and keywords are empty.
+58,Java frameworks frequently used in the modern SWE internships such as Spring?,frameworks internships java,,pass,frameworks internships java,Mentions Java frameworks and internships.
+59,,,,pass,,Empty/null expectation and keywords are empty.
+60,Team work,groupwork,,pass,groupwork,Expectation is about teamwork.
+61,learn how to develop a software app,pending,,fail,se code,Expectation about developing an app implies software engineering and coding; 'pending' is inappropriate.
+62,I wish to explore more in this subject as I have never had much experience before. My goal is to gain some proficiency in Software Engineering and get and internship.,internships se,,pass,internships se,Expresses interest in SE and obtaining an internship.
+63,,,,pass,,Empty/null expectation and keywords are empty.
+64,,,,pass,,Empty/null expectation and keywords are empty.
+65,I would like to learn more about proper software testing techniques.,testing,,pass,testing,Explicitly requests software testing techniques.
+66,"Git, documentation, unit and integration tests",documentation git testing,,pass,documentation git testing,"Expectation lists Git, documentation, and tests."
+67,,,,pass,,Empty/null expectation and keywords are empty.
+68,"Formal understanding of SWE Principals, better understanding on how to use Github and collaborate within Github.",git groupwork,,pass,git groupwork,Mentions GitHub usage and collaboration.
+69,"Using GitHub and itellij more effectively, coding project management",git workflow,,pass,git workflow,"Mentions GitHub, IntelliJ usage and project management (workflow)."
+70,How to make a scalable software,performance,,pass,performance,Asks about making scalable software (performance/scalability).
+71,,,,pass,,Empty/null expectation and keywords are empty.
+72,"Git version control, Agile, how to work with hardware engineers and real world inputs - e.g. autonomous vehicle camera sensors or iOT devices; of course this should be covered more in depth in Computer Vision but a basic introduction would be nice",git industry workflow,,pass,git industry workflow,"Mentions Git, Agile/workflow, and working with industry/hardware engineers."
+73,,,,pass,,Empty/null expectation and keywords are empty.
+74,,,,pass,,Empty/null expectation and keywords are empty.
+75,NIL,,,pass,,Expectation marked 'NIL' (null-like) and keywords are empty.
+76,Learn to utilize more on Git and also to learn how to properly package and have the right architecture in software development.,design git,,pass,design git,Mentions Git and software architecture/design.
+77,Professional Usage of Git and Github. Software Engineering fundamentals and understanding.,git,,fail,git se,Mentions Git and also software engineering fundamentals; missing 'se' keyword.
+78,,,,pass,,Empty/null expectation and keywords are empty.
+79,NA,,,pass,,Expectation 'NA' (null-like) and keywords are empty.
+80,Software engineering,se,,pass,se,Expectation explicitly 'Software engineering'.
+81,,,,pass,,Empty/null expectation and keywords are empty.
+82,,,,pass,,Empty expectation; no keywords required.
+83,"I want to imbibe good, safe software engineering principles and practices. I want to develop myself not just as an individual programmer but on how to work with others in a bigger project.",security,,fail,se groupwork,Asks for SE practices and working with others; current 'security' is incorrect.
+84,"How to actually properly start a new SWE project, system design, how to properly merge pull requests, how to manage different versions of the same project (if thats even something that people do)",design git,,pass,design git,Mentions system design and version/version control/PRs.
+85,,,,pass,,Empty expectation; no keywords required.
+86,be proficient in SE practices,se,,pass,se,Explicitly asks to be proficient in SE practices.
+87,,,,pass,,Empty expectation; no keywords required.
+88,,,,pass,,Empty expectation; no keywords required.
+89,,,,pass,,Empty expectation; no keywords required.
+90,,,,pass,,Empty expectation; no keywords required.
+91,NA,,,pass,,'NA' treated as null-like; no keywords required.
+92,"The structure of building a project. I feel like with my education so far, I have been learning a lot about the languages, giving me a good base, but i do not know how to use the knowledge to make my own projects/hackathon participations due to the structure of the tech stack, how to start ideating etc.",pending,,fail,workflow se,Asks for structure of building projects/ideation; current 'pending' is not a valid keyword.
+93,,,,pass,,Empty expectation; no keywords required.
+94,,,,pass,,Empty expectation; no keywords required.
+95,,,,pass,,Empty expectation; no keywords required.
+96,System design and project management,design workflow,,pass,design workflow,Explicitly requests system design and project management.
+97,,,,pass,,Empty expectation; no keywords required.
+98,,,,pass,,Empty expectation; no keywords required.
+99,"Just how to properly do a project and whether software engineering is really for me, also want to be able to code on the spot",interest se,,fail,interest se code,"Asks about career interest, doing projects, and coding on the spot; current missing 'code'."
+100,,,,pass,,Empty expectation; no keywords required.
+101,Having better software engineering practices and teamwork skills,groupwork,,fail,se groupwork,Requests SE practices and teamwork; current has only 'groupwork'.
+102,Git,git,,pass,git,Explicitly 'Git'.
+103,Project organisation and code review.,code,,fail,code workflow,Mentions project organisation (workflow) and code review (code); current has only 'code'.
+104,,,,pass,,Empty expectation; no keywords required.
+105,,,,pass,,Empty expectation; no keywords required.
+106,,,,pass,,Empty expectation; no keywords required.
+107,,,,pass,,Empty expectation; no keywords required.
+108,,,,pass,,Empty expectation; no keywords required.
+109,,,,pass,,Empty expectation; no keywords required.
+110,,,,pass,,Empty expectation; no keywords required.
+111,I want to learn how to use frontend and backend together. I have heard that the programming projects in 2103 are mostly backend only (with not / not a lot of frontend code). I want to be taught react.,backend desktop frameworks web,,pass,backend desktop frameworks web,Wants frontend+backend and React (framework/web); current keywords cover these.
+112,NIL,,,pass,,'NIL' treated as null-like; no keywords required.
+113,NIL,,,pass,,'NIL' treated as null-like; no keywords required.
+114,,,,pass,,Empty expectation; no keywords required.
+115,,,,pass,,Empty expectation; no keywords required.
+116,,,,pass,,Empty expectation; no keywords required.
+117,git,git,,pass,git,Explicitly 'git'.
+118,"Version control, writing clean and maintainable code in a large codebase, some app/web development",code git large web,,pass,code git large web,"Mentions version control, maintainable code in large codebase, and app/web development."
+119,#NAME?,,,pass,,'#NAME?' treated as null-like; no keywords required.
+120,,,,pass,,Empty expectation; no keywords required.
+121,,,,pass,,Empty expectation; no keywords required.
+122,,,,pass,,Empty expectation — keywords correctly empty.
+123,,,,pass,,Empty expectation — keywords correctly empty.
+124,,,,pass,,Empty expectation — keywords correctly empty.
+125,"flow of software engineering, when we are given a software engineering task, how should we approach it, plan it, then execute it; what are some tools that could help us during the process",workflow,,pass,workflow,Expectation about process/tools — workflow is appropriate.
+126,,,,pass,,Empty expectation — keywords correctly empty.
+127,,,,pass,,Empty expectation — keywords correctly empty.
+128,basic software engineering skills and how do effectively work in a team of SWEs to gain skills for internships,internships se,,fail,internships se groupwork,Mentions internships and teamwork — missing groupwork label.
+129,,,,pass,,Empty expectation — keywords correctly empty.
+130,"I expect to learn how to use git effectively, eg. how to use pull request etc",git,,pass,git,Explicitly about using Git and PRs — git is correct.
+131,Nil,,,pass,,Null-like expectation ('Nil') — keywords correctly empty.
+132,NA,,,pass,,Null-like expectation ('NA') — keywords correctly empty.
+133,,,,pass,,Empty expectation — keywords correctly empty.
+134,,,,pass,,Empty expectation — keywords correctly empty.
+135,,,,pass,,Empty expectation — keywords correctly empty.
+136,,,,pass,,Empty expectation — keywords correctly empty.
+137,applications of more se concepts,se,,pass,se,General software engineering concepts — se is appropriate.
+138,"I want to learn how to organize and plan projects, mainly the crucial things needed before execution",workflow,,pass,workflow,About organizing/planning projects — workflow fits.
+139,,,,pass,,Empty expectation — keywords correctly empty.
+140,,,,pass,,Empty expectation — keywords correctly empty.
+141,,,,pass,,Empty expectation — keywords correctly empty.
+142,,,,pass,,Empty expectation — keywords correctly empty.
+143,"Proper version control and collaboration on GitHub such as pull requests etc, especially with more than 2 people involved. Software testing",git groupwork testing,,pass,git groupwork testing,"Mentions version control, collaboration, and testing — all labels present."
+144,Teamwork and collaboration!,groupwork,,pass,groupwork,Explicitly teamwork/collaboration — groupwork is correct.
+145,,,,pass,,Empty expectation — keywords correctly empty.
+146,I want to learn more about Java in software engineering.,java,,pass,java,Explicit Java interest — java is correct.
+147,,,,pass,,Empty expectation — keywords correctly empty.
+148,nil,,,pass,,Null-like expectation ('nil') — keywords correctly empty.
+149,,,,pass,,Empty expectation — keywords correctly empty.
+150,Nil,,,pass,,Null-like expectation ('Nil') — keywords correctly empty.
+151,NIL,,,pass,,Null-like expectation ('NIL') — keywords correctly empty.
+152,"I expect to learn how to use Git effectively and also at the same time, how to work and manage a software engineering project well",git,,fail,git workflow groupwork,Mentions Git and project management/teamwork — missing workflow/groupwork labels.
+153,-,,,pass,,Treated as empty ('-') — keywords correctly empty.
+154,"How software is built from start to finish + general flow of building a software How to write clean, readable and CORRECT code... Exposure to common tools used in industry How to work in teams ( + proper way to use git & github) General good coding practices and habits",git groupwork industry,,fail,code workflow git groupwork industry,"Expectation covers workflow, coding practices, tools, teamwork — current labels miss code and workflow."
+155,NIL,,,pass,,Null-like expectation ('NIL') — keywords correctly empty.
+156,,,,pass,,Empty expectation — keywords correctly empty.
+157,,,,pass,,Empty expectation — keywords correctly empty.
+158,,,,pass,,Empty expectation — keywords correctly empty.
+159,Nil.,pending,,fail,,Null-like expectation ('Nil.') — keywords must be empty but contain 'pending'.
+160,,,,pass,,Empty expectation — keywords correctly empty.
+161,Learn about SWE practices,se,,pass,se,General SWE practices — se is appropriate.
+162,Git usage and understand what software engineering is like,git,,fail,git se,Expectation mentions Git and general software engineering; missing 'se'.
+163,,,,pass,,Empty expectation and no keywords (correct).
+164,SWE skills that are used in the real world.,industry se,,pass,industry se,Matches expectation about real-world SWE skills.
+165,Github as I have no much experience using it.,git,,pass,git,Expectation about Git/GitHub usage.
+166,Learn more advanced git features.,git,,pass,git,Expectation is specifically about advanced Git features.
+167,,,,pass,,Empty expectation and no keywords (correct).
+168,"Using Java as the main language to create an industrial standard project.  Master the skills of project management, including the use of Git.",git industry java workflow,,pass,git industry java workflow,"Expectation mentions Java, industrial standards, project management and Git."
+169,,,,pass,,Empty expectation and no keywords (correct).
+170,,,,pass,,Empty expectation and no keywords (correct).
+171,,,,pass,,Empty expectation and no keywords (correct).
+172,,,,pass,,Empty expectation and no keywords (correct).
+173,,,,pass,,Empty expectation and no keywords (correct).
+174,,,,pass,,Empty expectation and no keywords (correct).
+175,,,,pass,,Empty expectation and no keywords (correct).
+176,,,,pass,,Empty expectation and no keywords (correct).
+177,,,,pass,,Empty expectation and no keywords (correct).
+178,,,,pass,,Empty expectation and no keywords (correct).
+179,,,,pass,,Empty expectation and no keywords (correct).
+180,,,,pass,,Empty expectation and no keywords (correct).
+181,Git  Proper Software Practices,git,,fail,git se,Mentions Git and general software practices; missing 'se'.
+182,Utilizing the Git system.,git,,pass,git,Expectation about using Git.
+183,,,,pass,,Empty expectation and no keywords (correct).
+184,"I really want to learn how I can make sure my programs are correct (almost like proving that its right). Right now my development workflow is more akin to test driven development, I write tests, I code, I check if it passes the tests and I repeat. It feels as if I am writing patches on top of my code to fit that specific test case. I know that's not right. And I want to change the way I code to move away from this direction of coding. Mostly because as my projects get more serious, this patching method doesn't seem particularly appealing because now I need to prove to other people that my program is correct especially when the program is so complex that is can't fit in any humans working memory. For instance, I am currently working on this programming language compiler: github.com/kavishsathia/star, and I feel like I am just writing patches on top of patches to make the compiler work. I want to learn the right way to code, and I hope this course can help me with that!",git testing workflow,,fail,git testing code workflow,"Discusses Git, testing/TDD and coding practices/workflow; missing 'code'."
+185,,,,pass,,Empty expectation and no keywords (correct).
+186,,,,pass,,Empty expectation and no keywords (correct).
+187,"I hope to learn the confidence to handle large codebases... currently, when I download a GitHub repo and discover that it's a mess, my first instinct is to leave my workstation for the rest of the day.",git large,,pass,git large,Expectation about handling large codebases and Git.
+188,* Project management skills specific to software engineering  * How to structure a project using GitHub  * Better understand the level of effort required for larger scale projects,git large workflow,,fail,git large workflow se,"Mentions GitHub structure, large-scale projects, and project management for SE; missing 'se'."
+189,-,,,fail,pending,Expectation is a single dash '-' (unclear); mark as pending per rules.
+190,,,,pass,,Empty expectation and no keywords (correct).
+191,"Working with teammates, delivering quality code, common SWE practices such as CI/CD.",devops groupwork,,fail,groupwork code devops,"Mentions teamwork, delivering quality code and CI/CD; current missing 'code'."
+192,,,,pass,,Empty expectation and no keywords (correct).
+193,How to make working software from scratch,pending,,fail,se workflow code,Expectation asks how to make working software from scratch; should be general SE/workflow/code rather than 'pending'.
+194,,,,pass,,Empty expectation and no keywords (correct).
+195,,,,pass,,Empty expectation and no keywords (correct).
+196,,,,pass,,Empty expectation and no keywords (correct).
+197,,,,pass,,Empty expectation and no keywords (correct).
+198,Through this course I expect to learn about software design principles that allow me to improve my teamwork skill.,design groupwork,,pass,design groupwork,Expectation about design principles and improving teamwork.
+199,,,,pass,,Empty expectation and no keywords (correct).
+200,,,,pass,,Empty expectation and no keywords (correct).
+201,"Using Git, learning how to write effective documentation",documentation git,,pass,documentation git,Expectation mentions Git and writing effective documentation.
+202,,,,pass,,Empty expectation; keywords correctly empty.
+203,,,,pass,,Empty expectation; keywords correctly empty.
+204,,,,pass,,Empty expectation; keywords correctly empty.
+205,1. Knowledge about git  2. Testing (eg. unit test)  ... ...,git testing,,pass,git testing,Expectation mentions git and unit testing; keywords match.
+206,"Hopefully Rust but since it's Java I know it's not happening. Otherwise anything about optimizing performance-critical systems, concurrency, multithreading, and network stuff.",java network performance,,pass,java network performance,"Expectation mentions Java, network topics, and performance/concurrency; keywords match."
+207,,,,pass,,Empty expectation; keywords correctly empty.
+208,-,,,pass,,Expectation is a hyphen (treated as empty); keywords correctly empty.
+209,,,,pass,,Empty expectation; keywords correctly empty.
+210,"Writing clean, readable and modular code  very good feature outlines and descriptions   advanced usage of git and github   collaborating as a team effectively while using GitHub   thinking in terms of systems and not just low level logic",git groupwork,,fail,code git groupwork design,Expectation requests clean/modular code and system-level thinking in addition to git and collaboration; current keywords miss code and design.
+211,N.A.,,,pass,,Expectation 'N.A.' treated as empty; keywords correctly empty.
+212,,,,pass,,Empty expectation; keywords correctly empty.
+213,,,,pass,,Empty expectation; keywords correctly empty.
+214,,,,pass,,Empty expectation; keywords correctly empty.
+215,,,,pass,,Empty expectation; keywords correctly empty.
+216,,,,pass,,Empty expectation; keywords correctly empty.
+217,"Software Engineering Lifecycle, Development Methodologies, Git/GitHub and possibly testing.",git testing workflow,,pass,git testing workflow,"Expectation lists lifecycle/methodologies, git, and testing; keywords match."
+218,,,,pass,,Empty expectation; keywords correctly empty.
+219,,,,pass,,Empty expectation; keywords correctly empty.
+220,,,,pass,,Empty expectation; keywords correctly empty.
+221,Strong fundamentals of Software Engineering which can allow me to branch to certain relation or perhaps more specific topics of software engineering and also helping me to secure a better internship in the future,internships se,,pass,internships se,Expectation asks for SE fundamentals and internship help; keywords match.
+222,,,,pass,,Empty expectation; keywords correctly empty.
+223,,,,pass,,Empty expectation; keywords correctly empty.
+224,"I want to learn more about cloud computing tools (AWS, Microsoft Azure...)",backend,,pass,backend,"Expectation mentions cloud tools (AWS/Azure), which maps to backend."
+225,,,,pass,,Empty expectation; keywords correctly empty.
+226,,,,pass,,Empty expectation; keywords correctly empty.
+227,-,,,pass,,Expectation is a hyphen (treated as empty); keywords correctly empty.
+228,,,,pass,,Empty expectation; keywords correctly empty.
+229,,,,pass,,Empty expectation; keywords correctly empty.
+230,-,,,pass,,Expectation is a hyphen (treated as empty); keywords correctly empty.
+231,,,,pass,,Empty expectation; keywords correctly empty.
+232,,,,pass,,Empty expectation; keywords correctly empty.
+233,,,,pass,,Empty expectation; keywords correctly empty.
+234,Good software enegineering principles  How to make good software for users  How to push projects (self or school) online onto platforms such as github for my own use or showcase  Some UI principles to follow when making software,git ui,,fail,se git ui,Expectation requests software engineering principles plus git and UI; current keywords miss 'se'.
+235,nil,,,pass,,Expectation 'nil' treated as empty; keywords correctly empty.
+236,API design.,design,,pass,design,Expectation is API design; 'design' matches.
+237,,,,pass,,Empty expectation; keywords correctly empty.
+238,,,,pass,,Empty expectation; keywords correctly empty.
+239,,,,pass,,Empty expectation; keywords correctly empty.
+240,Testing methodology,testing,,pass,testing,Expectation is testing methodology; 'testing' matches.
+241,"I want to learn SE principles and maybe defensive programming, how to use git proficiently and UML",code git uml,,fail,se code git uml,"Expectation includes SE principles (missing 'se'), defensive programming ('code'), git and UML; current keywords miss 'se'."
+242,,,,pass,,Empty expectation and no keywords (correct).
+243,"Scrum workflows, confluence, jira, github and git power user, basically software project management etc stuff",git workflow,,fail,git workflow documentation,Mentions Scrum/Jira (workflow) and Confluence (documentation) in addition to git; current missing documentation.
+244,no,,,pass,,Expectation 'no' treated as null-like and no keywords provided.
+245,CI/CD (Github Actions),devops git,,pass,devops git,CI/CD (GitHub Actions) maps to devops and git.
+246,,,,pass,,Empty expectation and no keywords (correct).
+247,,,,pass,,Empty expectation and no keywords (correct).
+248,,,,pass,,Empty expectation and no keywords (correct).
+249,Just good practices for software engineering.,se,,pass,se,General software engineering practices → se (correct).
+250,Just general skills that will assist me in taking up internships,internships,,pass,internships,Wants skills for internships (correct).
+251,,,,pass,,Empty expectation and no keywords (correct).
+252,git and gui design,desktop git,,pass,desktop git,Mentions git and GUI design; desktop (GUI) and git are appropriate.
+253,nil,,,pass,,'nil' treated as null-like and no keywords provided.
+254,Modern SWE Team Practices,se,,fail,workflow groupwork,Modern team practices imply workflow and groupwork; current 'se' is too general.
+255,nil,,,pass,,'nil' treated as null-like and no keywords provided.
+256,,,,pass,,Empty expectation and no keywords (correct).
+257,software engineering,se,,pass,se,Explicit 'software engineering' → se (correct).
+258,"Anything and everything, looking to just dig into whatever I can learn!",unsure,,pass,unsure,Open-ended interest → unsure (correct).
+259,nil,,,pass,,'nil' treated as null-like and no keywords provided.
+260,NA,,,pass,,'NA' treated as null-like and no keywords provided.
+261,,,,pass,,Empty expectation and no keywords (correct).
+262,,,,pass,,Empty expectation and no keywords (correct).
+263,I hope to learn more about web interface programming or related topics,web,,pass,web,Explicitly mentions web interface programming → web (correct).
+264,,,,pass,,Empty expectation and no keywords (correct).
+265,,,,pass,,Empty expectation and no keywords (correct).
+266,,,,pass,,Empty expectation and no keywords (correct).
+267,NIL,,,pass,,'NIL' treated as null-like and no keywords provided.
+268,,,,pass,,Empty expectation and no keywords (correct).
+269,,,,pass,,Empty expectation and no keywords (correct).
+270,,,,pass,,Empty expectation and no keywords (correct).
+271,,,,pass,,Empty expectation and no keywords (correct).
+272,"To be honest, I always struggled with coding since CS2030S and CS2040S. However, after i re-modded CS2030S, i found a bit more joy coding java out and passing the test case. I really hope to be able to learn how to make something like a website or application because I haven't been able to personally experience how a code can translate into the digital things that we use frequently. I did not do orbital also so I did not get a chance to experience that.",cs2030 dsa java orbital testing web,,pass,cs2030 dsa java orbital testing web,"Keywords accurately reflect mentioned topics (CS2030/2040, Java, testing, web, orbital)."
+273,,,,pass,,Empty expectation and no keywords (correct).
+274,,,,pass,,Empty expectation and no keywords (correct).
+275,,,,pass,,Empty expectation and no keywords (correct).
+276,nil,,,pass,,'nil' treated as null-like and no keywords provided.
+277,Use Git better,git,,pass,git,Wants to use Git better → git (correct).
+278,,,,pass,,Empty expectation and no keywords (correct).
+279,-,,,pass,,Expectation '-' treated as null-like and no keywords provided.
+280,Learning modern tech stacks,pending,,pass,pending,Vague request 'modern tech stacks' — pending is appropriate.
+281,Good SWE practices,se,,pass,se,General 'Good SWE practices' → se (correct).
+282,How to document user and server guide and use Git and GitHub for collaboration,documentation git groupwork,,pass,documentation git groupwork,"Matches expectation: documenting guides, Git/GitHub collaboration."
+283,Nil,,,pass,,Expectation is null-like; no keywords required.
+284,-,,,pass,,Expectation is null-like; no keywords required.
+285,Nil,,,pass,,Expectation is null-like; no keywords required.
+286,"React, using cloud computing services",backend frameworks web,,pass,frameworks web backend,"React (frameworks, web) and cloud computing (backend/cloud)."
+287,NIL,,,pass,,Expectation is null-like; no keywords required.
+288,,,,pass,,Empty expectation; no keywords required.
+289,,,,pass,,Empty expectation; no keywords required.
+290,,,,pass,,Empty expectation; no keywords required.
+291,Using AI in software dev,ai,,pass,ai,Explicit mention of using AI in software development.
+292,N/A,,,pass,,Expectation is null-like; no keywords required.
+293,"Git, CI/CD",devops git,,pass,devops git,"Git and CI/CD mentioned (git, devops)."
+294,nil,,,pass,,Expectation is null-like; no keywords required.
+295,I want to learn what code reviews are about.,code,,pass,code,Asks about code reviews—related to coding practices.
+296,,,,pass,,Empty expectation; no keywords required.
+297,,,,pass,,Empty expectation; no keywords required.
+298,Nil,,,pass,,Expectation is null-like; no keywords required.
+299,Nil,,,pass,,Expectation is null-like; no keywords required.
+300,Hosting backend servers using tools like AWS or other tools that a normal person who have to pay,backend,,pass,backend,Hosting backend servers on cloud (AWS) — backend/cloud services.
+301,NA,,,pass,,Expectation is null-like; no keywords required.
+302,How to use git terminal professionally,git,,pass,git,Explicitly about using Git in terminal.
+303,,,,pass,,Empty expectation; no keywords required.
+304,,,,pass,,Empty expectation; no keywords required.
+305,Learning to write clean readable code that is scalable.,code performance,,pass,code performance,"Clean, readable, scalable code → code and performance."
+306,,,,pass,,Empty expectation; no keywords required.
+307,interview prep,internships,,pass,internships,Interview/portfolio prep relates to internships/resume relevance.
+308,,,,pass,,Empty expectation; no keywords required.
+309,NIL,,,pass,,Expectation is null-like; no keywords required.
+310,* Steps to take when developing a program (eg. workflow / planning etc)  * Proficiency in Git / CI / CD  * Learning new libraries or frameworks,devops frameworks git workflow,,pass,devops frameworks git workflow,"Mentions workflow, Git, CI/CD, and learning frameworks."
+311,,,,pass,,Empty expectation; no keywords required.
+312,"Learning what does the role ""software engineer"" really do",interest,,pass,interest,Asking what a software engineer does—gauging interest/career.
+313,,,,pass,,Empty expectation; no keywords required.
+314,"Develop projects that will be useful for portfolio and internships, maybe gain more insights whether i want to pursue SE in the future.",internships interest se,,pass,internships interest se,"Portfolio/internship value and deciding on SE career (internships, interest, se)."
+315,nil,,,pass,,Expectation is null-like; no keywords required.
+316,,,,pass,,Empty expectation; no keywords required.
+317,Git and how to properly maintain code. And learn more about CI/CD pipelines,devops git,,fail,git code devops,"Expectation includes Git, code maintenance, and CI/CD; current missing 'code'."
+318,Writing Unit Test effectively,testing,,pass,testing,Explicitly about writing unit tests.
+319,how to work better in big groups for a single project,groupwork large,,pass,groupwork large,Asks about working better in big groups — groupwork and large-team context.
+320,How to be a better software engineer; common practices,pending,,fail,se,Broad request about being a better software engineer maps to 'se'; 'pending' is inappropriate here.
+321,,,,pass,,Empty expectation; no keywords required.
+322,,,,pass,,Empty/null expectation — keywords must be empty.
+323,,,,pass,,Empty/null expectation — keywords must be empty.
+324,,,,pass,,Empty/null expectation — keywords must be empty.
+325,,,,pass,,Empty/null expectation — keywords must be empty.
+326,"SWE terminology, practices etc.",se,,pass,se,Expectation about software engineering terminology/practices — 'se' matches.
+327,,,,pass,,Empty/null expectation — keywords must be empty.
+328,Nil,,,pass,,Expectation marked 'Nil' (null-like) — keywords must be empty.
+329,git  docker  react,docker frameworks git web,,pass,git docker frameworks web,"Expectation lists git, docker, react — current keywords cover git, docker and React as frameworks/web."
+330,,,,pass,,Empty/null expectation — keywords must be empty.
+331,,,,pass,,Empty/null expectation — keywords must be empty.
+332,,,,pass,,Empty/null expectation — keywords must be empty.
+333,,,,pass,,Empty/null expectation — keywords must be empty.
+334,,,,pass,,Empty/null expectation — keywords must be empty.
+335,,,,pass,,Empty/null expectation — keywords must be empty.
+336,,,,pass,,Empty/null expectation — keywords must be empty.
+337,Na,,,pass,,Expectation 'Na' treated as null-like — keywords must be empty.
+338,to learn how to work in teams and understand all the necessary features when designing a system,groupwork,,fail,groupwork design,Mentions teamwork and designing system features — current only has groupwork; add design.
+339,,,,pass,,Empty/null expectation — keywords must be empty.
+340,I hope to learn the more advanced features of github as well as how to write a proper user guide that would actually attract potential users.,documentation git,,pass,documentation git,Advanced GitHub features -> git; writing user guide -> documentation.
+341,-,,,pass,,Expectation '-' treated as null-like — keywords must be empty.
+342,,,,pass,,Empty/null expectation — keywords must be empty.
+343,,,,pass,,Empty/null expectation — keywords must be empty.
+344,Just software engineering skills required in the professional world,industry se,,pass,industry se,Expectation about professional software engineering skills — 'industry' and 'se' match.
+345,,,,pass,,Empty/null expectation — keywords must be empty.
+346,,,,pass,,Empty/null expectation — keywords must be empty.
+347,nil,,,pass,,Expectation 'nil' treated as null-like — keywords must be empty.
+348,,,,pass,,Empty/null expectation — keywords must be empty.
+349,,,,pass,,Empty/null expectation — keywords must be empty.
+350,"I hope to hone my software engineering practices and cultivate good habits with regards to submitting pull requests, etc.",git,,fail,git se,Mentions PR habits (git) and general SE practices — current has git but missing 'se'.
+351,,,,pass,,Empty/null expectation — keywords must be empty.
+352,"Software Development Life Cycle, Git, CI/CD, Standard practices",devops git,,fail,git devops workflow se,"Mentions SDLC (workflow), Git, CI/CD (devops), standard practices (se) — current missing workflow and se."
+353,,,,pass,,Empty/null expectation — keywords must be empty.
+354,,,,pass,,Empty/null expectation — keywords must be empty.
+355,,,,pass,,Empty/null expectation — keywords must be empty.
+356,,,,pass,,Empty/null expectation — keywords must be empty.
+357,,,,pass,,Empty/null expectation — keywords must be empty.
+358,,,,pass,,Empty/null expectation — keywords must be empty.
+359,Coding in a team setting of more than 2 team members. (I have not done any larger scale projects before),groupwork large,,pass,groupwork large,Expectation about coding in larger team — 'groupwork' and 'large' match.
+360,-,,,pass,,Expectation '-' treated as null-like — keywords must be empty.
+361,,,,pass,,Empty/null expectation — keywords must be empty.
+362,Software engineering a project with a team.,se,,fail,se groupwork,Mentions software engineering and team work; missing groupwork keyword.
+363,NIL,,,pass,,Expectation is null-like (NIL) and keywords are empty.
+364,,,,pass,,Empty expectation and empty keywords.
+365,,,,pass,,Empty expectation and empty keywords.
+366,"How to maintain a Github repo (in fact, what does it mean by repo health/build passing in certain Github repos?)  What template should I use when submitting issues/PRs?  How should I design a software so that other programmers can continue to build on it in the future?",git,,fail,git documentation devops design code,"Covers GitHub maintenance, CI/build status, issue/PR templates, and designing maintainable software."
+367,,,,pass,,Empty expectation and empty keywords.
+368,-,,,pass,,Expectation is null-like ('-') and keywords are empty.
+369,,,,pass,,Empty expectation and empty keywords.
+370,,,,pass,,Empty expectation and empty keywords.
+371,,,,pass,,Empty expectation and empty keywords.
+372,How to develop software and how SE function in teams.,se,,fail,se groupwork,Asks about developing software and team functioning; missing groupwork.
+373,Git version control,git,,pass,git,Expectation is Git version control and keyword matches.
+374,,,,pass,,Empty expectation and empty keywords.
+375,,,,pass,,Empty expectation and empty keywords.
+376,,,,pass,,Empty expectation and empty keywords.
+377,design patterns,design,,pass,design,Design patterns mapped correctly to design.
+378,,,,pass,,Empty expectation and empty keywords.
+379,nil,,,pass,,Expectation is null-like ('nil') and keywords are empty.
+380,Get better at debugging,debugging,,pass,debugging,Expectation asks to get better at debugging and keyword matches.
+381,,,,pass,,Empty expectation and empty keywords.
+382,-,,,pass,,Expectation is null-like ('-') and keywords are empty.
+383,,,,pass,,Empty expectation and empty keywords.
+384,,,,pass,,Empty expectation and empty keywords.
+385,,,,pass,,Empty expectation and empty keywords.
+386,"Specifically software engineering, more on github and building an application in Java.",git java,,fail,se git java,"Mentions software engineering, GitHub, and Java; missing 'se' keyword."
+387,,,,pass,,Empty expectation and empty keywords.
+388,Nil,,,pass,,Expectation is null-like ('Nil') and keywords are empty.
+389,,,,pass,,Empty expectation and empty keywords.
+390,,,,pass,,Empty expectation and empty keywords.
+391,,,,pass,,Empty expectation and empty keywords.
+392,,,,pass,,Empty expectation and empty keywords.
+393,,,,pass,,Empty expectation and empty keywords.
+394,Na,,,pass,,Expectation is null-like ('Na') and keywords are empty.
+395,,,,pass,,Empty expectation and empty keywords.
+396,Nil,,,pass,,Expectation is null-like ('Nil') and keywords are empty.
+397,Programming best practices and formally learning SWE concepts,code,,fail,code se,Mentions programming best practices and SWE concepts; add 'se' for software engineering.
+398,,,,pass,,Empty expectation and empty keywords.
+399,NA,,,pass,,Expectation is null-like ('NA') and keywords are empty.
+400,Nil,,,pass,,Expectation is null-like ('Nil') and keywords are empty.
+401,,,,pass,,Empty expectation and empty keywords.
+402,Github and Git,git,,pass,git,Expectation explicitly about Git/GitHub; keywords correct.
+403,"Backend programming, Java, c++/c, git, github",backend git java,,pass,backend git java,"Expectation lists backend, Java and git; keywords present."
+404,Allowing me to manage my backend better,backend,,pass,backend,Expectation about managing backend; keyword correct.
+405,NA,,,pass,,Expectation null-like (NA); keywords must be empty.
+406,,,,pass,,Empty expectation; keywords empty as required.
+407,,,,pass,,Empty expectation; keywords empty as required.
+408,Integrating AI agents into modern SE development.,ai,,fail,ai se,Mentions AI agents in software engineering — include both 'ai' and 'se'.
+409,,,,pass,,Empty expectation; keywords empty as required.
+410,"SWE principles, CI/CD",devops,,fail,se devops workflow,Mentions SWE principles and CI/CD — should include 'se' and 'workflow' in addition to 'devops'.
+411,Improve my coding ability,code,,pass,code,Expectation about improving coding ability; keyword correct.
+412,"I want to move beyond just writing functional code and learn how to properly organize large codebases using strict Software Architecture and Design patterns.  I am also eager to master advanced Git internals, set up proper CI/CD workflows, and improve my soft skills(like communication) within a software team.",design devops git large soft workflow,,pass,design devops git large soft workflow,"All relevant tags (design, git, CI/CD/devops, large codebases, soft skills, workflow) are present."
+413,,,,pass,,Empty expectation; keywords empty as required.
+414,,,,pass,,Empty expectation; keywords empty as required.
+415,,,,pass,,Empty expectation; keywords empty as required.
+416,Git.,git,,pass,git,Expectation about Git; keyword correct.
+417,front end and backend skills and the entire pipeline that a swe build,backend desktop devops,,fail,backend ui devops workflow,"Mentions front-end, backend and the full pipeline — should include front-end (UI), backend and pipeline/devops/workflow."
+418,How to build softwares from ground,pending,,fail,se design workflow devops,"Building software from the ground up implies SE, design/architecture, and deployment pipeline (workflow/devops). 'pending' is inappropriate."
+419,,,,pass,,Empty expectation; keywords empty as required.
+420,,,,pass,,Empty expectation; keywords empty as required.
+421,-,,,pass,,Expectation null-like ('-'); keywords must be empty.
+422,Software engineering skills,se,,pass,se,Expectation explicitly about software engineering skills; keyword correct.
+423,NA,,,pass,,Expectation null-like (NA); keywords must be empty.
+424,I hope to become more familiar with Git. I hope to build some practical projects that can really be used in real life (most importantly to expose myself to the from-design-to-deployment process).,devops git workflow,,fail,git devops workflow design,"Mentions Git and from-design-to-deployment; include 'design' in addition to 'git', 'devops', 'workflow'."
+425,NIL,,,pass,,Expectation null-like (NIL); keywords must be empty.
+426,Git & frontend tool & backend tool,backend desktop git,,pass,backend desktop git,"Expectation lists git, frontend and backend tools; keywords appropriate."
+427,Nope,,,pass,,Expectation 'Nope' treated as null-like; keywords should be empty.
+428,,,,pass,,Empty expectation; keywords empty as required.
+429,Working more efficiently with git and using proper software engineering principles in my code,git performance,,fail,git se code,Expectation about git and proper SE principles — should be 'git' and 'se'/'code'; 'performance' is not indicated.
+430,,,,pass,,Empty expectation; keywords empty as required.
+431,real life internship skills or tools,internships,,pass,internships,Expectation explicitly about internship skills/tools; keyword correct.
+432,Good Software Engineering Practices,se,,pass,se,Expectation about good software engineering practices; keyword correct.
+433,.,,,pass,,Expectation null-like ('.'); keywords must be empty.
